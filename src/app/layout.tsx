@@ -25,10 +25,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-          <Header/>
-        {children}
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`} style={{ backgroundColor: "#0f0d1a" }}>
+       <div className="container mx-auto px-12">
+        <Header/>
+        <div style={{paddingTop: "5rem"}}>
+          {children}
+        </div>
+        </div>
       </body>
     </html>
   );
